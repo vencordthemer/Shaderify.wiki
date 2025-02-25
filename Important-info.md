@@ -1,0 +1,1 @@
+You may need a beefy pc to run this, but like [Easy Optimization](https://modrinth.com/modpack/easy-optimizer) there are many optimization mods.
