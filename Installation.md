@@ -1,0 +1,1 @@
+As of now we are only on [Modrinth](https://modrinth.com/modpack/shaderify). Soon I will make a zip file for it.
